@@ -37,7 +37,7 @@ You may be asking why would you ever use Plutonium for BO1? Because it quite lit
 
 #### What you as a player need to do
 
-All you have to do is have `cg_drawChecksums` set to `1` at the start of your run once, making sure the text is readable. We would suggest you have it enabled until you get a game going, then toggle it off with a bind once you have a run.
+All you have to do is have `cg_drawChecksums` set to `1` at the start of your run once, making sure the text is readable. I would suggest you have it enabled until you get a game going, then toggle it off once you have a run.
 
 Toggle bind: `bind KEY "toggle cg_drawChecksums 0 1"`
 
@@ -51,9 +51,7 @@ Finally, at the end of your game, simply show the scoreboard once. If your game 
 <details>
 <summary>Click to view.</summary>
 
-If you just want to run the game with no client or external programs to check your game, then you can use the standard for world records as seen with the top players.
-
-This is not perfect, but is still worth doing as any way to verify games at all, is better than no verification at all.
+This is not perfect, but is still worth doing because partial verification is better than no verification at all.
 
 - Showing that you launch the game from `BlackOps.exe` to prevent any runtime injections.
   - Do NOT launch from the BGamer Launcher or any third party launcher, ensure you start from the game executable.
