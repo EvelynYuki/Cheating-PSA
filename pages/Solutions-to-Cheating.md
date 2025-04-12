@@ -35,11 +35,15 @@ You may be asking why would you ever use Plutonium for BO1? Because it quite lit
 - Dvar/Command protection is in place now for everything that is listed here, they now require `sv_cheats` to be enabled in order to be used, and is reset once that command is toggled off.
 	- In the pause menu and the scoreboard menu, an indicator will appear if `sv_cheats` is ever enabled during a game. 
 
+### What you as a player need to do
+
 All you have to do is have `cg_drawChecksums` set to `1` at the start of your run once, making sure the text is readable. We would suggest you have it enabled until you get a game going, then toggle it off with a bind once you have a run.
 
 Toggle bind: `bind KEY "toggle cg_drawChecksums 0 1"`
 
 Config path: `%LocalAppData%\Plutonium\storage\t5\players\config.cfg`
+
+Finally, at the end of your game, simply show the scoreboard once. If your game ends to a game over, then let the final scoreboard show up.
 </details>
 
 ### Steam/BGamer - Showing Files
