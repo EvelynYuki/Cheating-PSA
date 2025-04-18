@@ -58,7 +58,7 @@ This is not perfect, but is still worth doing because partial verification is be
     - If using BGamer, simply start hostmode and then open the game executable.
     - The reason for this is the fact that there are BGamer launchers (and other various launcher scripts) that force the game to load custom fastfiles, which again can do anything.
 - Showing the the entire `zone` folder and all of its subdirectories.
-  - Make sure any extra files are removed from these folders, as the extra files are deemed as stealth patches, custom files were also voted on and are disallowed.
+  - Make sure any extra files are removed from these folders, as the extra files are deemed as stealth patches, including `frontend_patch.ff` from Game Mod. Custom files were also voted on and are disallowed.
 - Showing that hidden files are enabled.
   - This proves that you do not have any extra files, especially in the zone folder and its subdirectories.
 
