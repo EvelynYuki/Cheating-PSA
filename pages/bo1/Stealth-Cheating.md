@@ -110,6 +110,8 @@ Any extra files in the zone folder and its subdirectories are a threat to integr
 
 > [!CAUTION]
 > An extra file can be any file type, it does not have to be a fastfile, even something as small as a PNG file can be a threat because there are ways of hiding extra data in completely normal looking files.
+> 
+> This includes the `frontend_patch.ff` file from Game Mod, as that can be modified and loaded with a map's fastfiles.
 
 ## Console Stealth Patching
 Console can have stealth patches via GSC injector mod menus, but modifying the script to not be a mod menu but something that would provide an advantage, such as a better setup.
