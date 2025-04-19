@@ -49,6 +49,8 @@ The following commands/Dvars can be modified or used to cheat:
 | `perk_weapMeleeMultiplier`       |                                                 Multiplier for knifing recovery time.                                                 |
 | `player_burstFireCooldown`       |                                      The cooldown between each semi automatic weapon burst fire.                                      |
 
+All of these commands are cheat protected on Plutonium. A `*` indicator will be on the top right of the scoreboard or pause menu when cheats have been toggled on at all during a game.
+
 ## No Printing
 No printing refers to setting the Dvar `cl_noprint` to `1`, this removes any on screen messages such as god mode toggle states.
 

@@ -1,5 +1,5 @@
 # The Solutions to Cheating in Zombies
-With all of this information taken into account, at least one of these things should be done to verify a game.
+With all of this information taken into account, I have come up with some solutions that are basically perfect.
 
 ## Preventing Splicing
 This is probably one of the longest standing cheating issues in zombies.
