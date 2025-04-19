@@ -23,6 +23,10 @@ The following commands/Dvars can be modified or used to cheat:
 | `g_disable_zombie_grab`      |                             Toggles the "stickiness" effect that the zombies in this game have.                             |
 | `jump_height`                |                                          The height that the player will jump at.                                           |
 | `jump_stepSize`              |                                The max you can step up to the top of a jump arc or platform.                                |
+| `player_clipSizeMultiplier`  |              Allows you to get more ammo in your weapons, can still be missed if you are not paying attention.              |
+| `perk_weapReloadMultiplier`  |                  Secondary multiplier for speed cola, can be used to reload faster in certain situations.                   |
+| `perk_weapRateMultiplier`    |               Secondary multiplier for double tap, can be used to shoot faster by a lot or by a small amount.               |
+| `player_burstFireCooldown`   |                                 The cooldown between each semi automatic weapon burst fire.                                 |
 
 ## No Printing
 No printing refers to setting the Dvar `cl_noprint` to `1`, this removes any on screen messages such as god mode toggle states.

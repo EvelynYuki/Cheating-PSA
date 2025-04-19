@@ -40,7 +40,14 @@ The following commands/Dvars can be modified or used to cheat:
 | `scr_dog_health_walk_multiplier` |                                      Health multiplier for when hellhounds start running at you.                                      |
 | `factoryAftereffectOverride`     |                                          Controls the teleporter after effect on Der Riese.                                           |
 | `theaterAftereffectOverride`     |                                        Controls the teleporter after effect on Kino Der Toten.                                        |
-| `zombie_unlock_all`              |                     When set to anything above `0` on some maps, you can buy any door without losing points.                          |
+| `zombie_unlock_all`              |                       When set to anything above `0` on some maps, you can buy any door without losing points.                        |
+| `player_clipSizeMultiplier`      |                   Allows you to get more ammo in your weapons, can still be missed if you are not paying attention.                   |
+| `perk_weapReloadMultiplier`      |                       Secondary multiplier for speed cola, can be used to reload faster in certain situations.                        |
+| `perk_weapRateMultiplier`        |                    Secondary multiplier for double tap, can be used to shoot faster by a lot or by a small amount.                    |
+| `perk_sprintRecoveryMultiplier`  |                       Multiplier for the sprint recovery time, can allow you to sprint again in a shorter time.                       |
+| `perk_weapSwitchMultiplier`      |                                                 Multiplier for weapon switching time.                                                 |
+| `perk_weapMeleeMultiplier`       |                                                 Multiplier for knifing recovery time.                                                 |
+| `player_burstFireCooldown`       |                                      The cooldown between each semi automatic weapon burst fire.                                      |
 
 ## No Printing
 No printing refers to setting the Dvar `cl_noprint` to `1`, this removes any on screen messages such as god mode toggle states.

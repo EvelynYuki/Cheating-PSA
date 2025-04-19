@@ -29,6 +29,12 @@ The following commands/Dvars can be modified or used to cheat:
 | `dtp_new_trajectory_multiplier` |                                         The multiplier for the new dive trajectory.                                         |
 | `dtp_post_move_pause`           |                            The amount of milliseconds that you can not move for after flopping.                             |
 | `dtp_startup_delay`             |                         Determines how long the player has to sprint for in order to dolphin dive.                          |
+| `player_clipSizeMultiplier`     |              Allows you to get more ammo in your weapons, can still be missed if you are not paying attention.              |
+| `perk_weapReloadMultiplier`     |                  Secondary multiplier for speed cola, can be used to reload faster in certain situations.                   |
+| `perk_weapRateMultiplier`       |               Secondary multiplier for double tap, can be used to shoot faster by a lot or by a small amount.               |
+| `perk_sprintRecoveryMultiplier` |                  Multiplier for the sprint recovery time, can allow you to sprint again in a shorter time.                  |
+| `perk_weapSwitchMultiplier`     |                                            Multiplier for weapon switching time.                                            |
+| `perk_weapMeleeMultiplier`      |                                            Multiplier for knifing recovery time.                                            |
 
 ## No Printing
 No printing refers to setting the Dvar `con_gameMsgWindow0MsgTime` to `0`, this removes any on screen messages such as god mode toggle states.
