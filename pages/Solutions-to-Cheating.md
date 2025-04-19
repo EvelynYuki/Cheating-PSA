@@ -69,7 +69,7 @@ Simply watching the gameplay will not cut it, as someone can just drop in a patc
 
 </details>
 
-### "The Bare Minimum"
+### The Bare Minimum
 <details>
 <summary>Click to view.</summary>
 
