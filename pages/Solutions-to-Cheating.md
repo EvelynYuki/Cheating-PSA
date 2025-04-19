@@ -60,7 +60,8 @@ This is not perfect, but is still worth doing because partial verification is be
     - If using BGamer, simply start hostmode and then open the game executable.
     - The reason for this is the fact that there are BGamer launchers (and other various launcher scripts) that force the game to load custom fastfiles, which again can do anything.
 - Showing the the entire `zone` folder and all of its subdirectories.
-  - Make sure any extra files are removed from these folders, as the extra files are deemed as stealth patches, including `frontend_patch.ff` from Game Mod. Custom files were also voted on and are disallowed.
+  - Make sure any extra files are removed from these folders, as the extra files are deemed as stealth patches, including `frontend_patch.ff` from Game Mod.
+  - Custom files were already voted on and are not allowed.
 - Showing that hidden files are enabled.
   - This proves that you do not have any extra files, especially in the zone folder and its subdirectories.
 
@@ -68,14 +69,16 @@ Simply watching the gameplay will not cut it, as someone can just drop in a patc
 
 </details>
 
-### The Bare Minimum
+### "The Bare Minimum"
 <details>
 <summary>Click to view.</summary>
 
-In the event that people are against the above solutions for whatever reason, you can also do the bare minimum:
+In the event that people are against the above solutions for whatever invalid reason:
 
-- Make sure the top right of your game and all HUD elements such as ammo counters are always visible.
-- Show your intro cutscene at the bare minimum, as well as the raw session to go along with it.
+- Show the intro cutscene of the game that plays before getting to the main menu, as well as the raw session to go along with it.
+- Ensure the top right of your game and all HUD elements such as ammo counters are always visible.
+
+It should be known that doing this only proves that you are not using Game Mod and not loading a mod with it, it does not prove anything else.
 
 </details>
 
