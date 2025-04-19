@@ -31,17 +31,24 @@ A program that monitors when games start and end, including information like the
 </details>
 
 ## World at War
+
+<details>
+  <summary>Click to view.</summary>
+
 Right now, this game is waiting for Plutonium to add the checksum features to T4. Once that is done then community patch can be created to force the checksums.
+
+</details>
 
 ## Black Ops
 
-### Plutonium (Recommended)
 <details>
   <summary>Click to view.</summary>
   
+Requiring Plutonium is going to be the only good way to verify games for reasons explained below.
+
 As of [r4811](https://plutonium.pw/docs/changelog/#r4811---t5-refactor), Plutonium for BO1 has been redone, and all issues that made the client not legit for runs in the past have been fixed.
 
-The following have also been added:
+The following things have also been added:
 
 - `cg_drawChecksums` command, this will take all of the files loaded by the game and create unique hashes based on that information, this can verify if a player is patching at all, running a mod through the client, or running verified patches too, for example animated camo patches.
 - Dvar/Command protection is in place now for everything that is listed here, they now require `sv_cheats` to be enabled in order to be used, and is reset once that command is toggled off.
@@ -57,22 +64,29 @@ The following have also been added:
 </details>
 
 ## Black Ops II
-Existing solution would be to:
+<details>
+  <summary>Click to view.</summary>
+
 - Use the latest version of Plutonium, it has the feature for checksums which is important.
 - Use a patch that forces the flashing of the patch checksums or toggling of `cg_drawChecksums`.
 - Any patches that are unknown should be an instant game dismissal, as any unknown patch can do anything (as an example, survival map trade luck patches are out there, so this is important), so only use the patch that is trusted.
 
+</details>
+
 ## Black Ops III
+
+<details>
+  <summary>Click to view.</summary>
+
 A custom [BOIII](https://github.com/Ezz-lol/boiii-free) client would be the best approach, with the following checks in place:
 
-- Verified mod hashing, or their checksums flashing on the screen on certain rounds
+- Overall GSC checksums like Plutonium currently has.
 - Stop abuse of Dvars/Commands, only allow certain ones that are harmless
-- Prevent all zone folder modification
-  - Monitoring all file changes
-  - Checking for extra zone files of any kind, does not matter
 - Check the game executable for modification
 - Prevent GSC injection
 - Prevent memory writing/reading, but allow verified programs like [LiveSplit](https://livesplit.org/) to read from memory.
+
+</details>
 
 # What does the community do with this info?
 The ways to verify world records have been laid out, now its just up to the communities of each game to the necessary steps to make the solutions a reality, or even improve off of them.
