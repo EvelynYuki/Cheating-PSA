@@ -44,6 +44,8 @@ Toggle bind: `bind KEY "toggle cg_drawChecksums 0 1"`
 Config path: `%LocalAppData%\Plutonium\storage\t5\players\config.cfg`
 
 Finally, at the end of your game, simply show the scoreboard once. If your game ends to a game over, then let the final scoreboard show up.
+
+Do not cover the top right of the game at any point.
 </details>
 
 ### Steam/BGamer - Showing Files
@@ -63,6 +65,17 @@ This is not perfect, but is still worth doing because partial verification is be
   - This proves that you do not have any extra files, especially in the zone folder and its subdirectories.
 
 Simply watching the gameplay will not cut it, as someone can just drop in a patch to make a certain aspect of the game only slightly easier, so much so that it would go unnoticed by even the top players.
+
+</details>
+
+### The Bare Minimum
+<details>
+<summary>Click to view.</summary>
+
+In the event that people are against the above solutions for whatever reason, you can also do the bare minimum:
+
+- Make sure the top right of your game and all HUD elements such as ammo counters are always visible.
+- Show your intro cutscene at the bare minimum, as well as the raw session to go along with it.
 
 </details>
 
