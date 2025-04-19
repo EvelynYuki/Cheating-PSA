@@ -56,9 +56,10 @@ The following things have also been added:
 
 #### What players need to do
 
-- I have created a patch that flashes the checksums on certain rounds and at the start of the game, use it. You can download it [here](https://gitlab.com/EvelynYuki/BO1-Pluto-Verifier).
+- Display the checksums by setting `cg_drawChecksums "1"` in your Plutonium config at `%LocalAppData%\Plutonium\storage\t5\players\config.cfg`.
+  - Alternatively, I have created a patch that flashes the checksums on certain rounds and at the start of the game. You can download it [here](https://gitlab.com/EvelynYuki/BO1-Pluto-Verifier).
 
-- Finally, at the end of your game, show the scoreboard. If your game ends to a game over, then let the final scoreboard show up.
+- At the end of your game, show the scoreboard at least once. If your game ends to a game over, then let the final scoreboard show up.
 
 - Do not cover the top right of the game at any point.
 </details>
