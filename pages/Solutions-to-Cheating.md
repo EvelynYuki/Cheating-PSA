@@ -2,14 +2,9 @@
 With all of this information taken into account, at least one of these things should be done to verify a game.
 
 ## Preventing Splicing
-<details>
-<summary>Click to view.</summary>
-
 This is probably one of the longest standing cheating issues in zombies.
 
-There are two solutions to this problem, however one will be better than the other:
-
-</details>
+There are multiple solutions to this problem, however one will be better than the other:
 
 ### Streaming with a Unix Timestamp overlay
 <details>
