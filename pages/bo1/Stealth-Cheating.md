@@ -140,6 +140,6 @@ Players have created programs to place both modified and vanilla fastfiles in th
 > [!WARNING]
 > This does appear to place vanilla files into the game if a player selects it. However, I must reiterate that vanilla fastfiles can be modified with zero indication that they've been modified.
 >
-> This is a semi private tool, we have no idea whats in the fastfiles from it. Any tool that does this can put any kind of patch in the game.
+> This is a semi private tool, you have no idea whats in the fastfiles from it. Any tool that does this can put any kind of patch in the game.
 
 # [Next Page: Black Ops II - Cheating](../bo2/Cheating.md)
