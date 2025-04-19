@@ -12,7 +12,9 @@ Last Updated: 4/19/2025
 
 ## Introduction
 This page aims to make people in the community aware that all Call of Duty Zombies games are at risk of cheating methods that are both obvious and undetectable. The intention is not to provide ways to cheat, but to make people aware of them and how they work, and what the proper solution for each game should be.
+
 ### If you are only interested in the solutions to cheating, [click here](/pages/Solutions-to-Cheating.md).
+
 ### Otherwise, [click here](/pages/definitions/Definitions.md) to start reading up on everything.
 
 ## Table of Contents
