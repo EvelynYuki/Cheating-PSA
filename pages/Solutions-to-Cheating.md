@@ -1,19 +1,39 @@
 # The Solutions to Cheating in Zombies
-With all of this information taken into account, at least one of these things are recommended.
+With all of this information taken into account, at least one of these things should be done to verify a game.
 
 ## Preventing Splicing
+<details>
+<summary>Click to view.</summary>
+
 This is probably one of the longest standing cheating issues in zombies.
 
 There are two solutions to this problem, however one will be better than the other:
 
+</details>
+
 ### Streaming with a Unix Timestamp overlay
+<details>
+<summary>Click to view.</summary>
+
 In addition to just streaming, whether that is on an alternate account or an unlisted YouTube stream, you should use an overlay of some kind that displays the [Unix Timestamp](https://www.epochconverter.com) so that the community can verify that games are played when they are claimed to have been played.
 
+</details>
+
 ### Streaming with an Entity Tracker
+<details>
+<summary>Click to view.</summary>
+
 Basically the same thing as the previous solution, except with an entity tracker on the screen at all times.
 
+</details>
+
 ### Live Game Monitoring
+<details>
+<summary>Click to view.</summary>
+
 A program that monitors when games start and end, including information like the round number and the map name, etc. That information would then be sent to lets say a public discord server via a webhook, this could work extremely well as you will always know when games are actually played. This would have to be created, but it is an idea that would work nonetheless.
+
+</details>
 
 ## World at War
 Right now, this game is waiting for Plutonium to add the checksum features to T4, however also needs:
