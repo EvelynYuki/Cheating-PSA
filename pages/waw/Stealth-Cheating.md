@@ -27,6 +27,7 @@ The following commands/Dvars can be modified or used to cheat:
 | `perk_weapReloadMultiplier`  |                  Secondary multiplier for speed cola, can be used to reload faster in certain situations.                   |
 | `perk_weapRateMultiplier`    |               Secondary multiplier for double tap, can be used to shoot faster by a lot or by a small amount.               |
 | `player_burstFireCooldown`   |                                 The cooldown between each semi automatic weapon burst fire.                                 |
+| `player_sprintStrafeSpeedScale` | Changed by certain backspeed patches, however is not actually changed on console, meaning it is unfair with console players. |
 
 ## No Printing
 No printing refers to setting the Dvar `cl_noprint` to `1`, this removes any on screen messages such as god mode toggle states.
