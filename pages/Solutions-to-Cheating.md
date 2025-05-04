@@ -56,12 +56,13 @@ The following things have also been added:
 
 #### What players need to do
 
-- Display the checksums by setting `cg_drawChecksums "1"` in your Plutonium config at `%LocalAppData%\Plutonium\storage\t5\players\config.cfg`.
-  - Alternatively, I have created a patch that flashes the checksums on certain rounds and at the start of the game. You can download it [here](https://gitlab.com/EvelynYuki/BO1-Pluto-Verifier).
+- Display the checksums at the start of each game at the very least. You can do this by setting a toggle bind for checksums in your Plutonium config at `%LocalAppData%\Plutonium\storage\t5\players\config.cfg`.
+  - Bind: `bind KEY "toggle cg_drawChecksums 0 1"`
 
 - At the end of your game, show the scoreboard at least once. If your game ends to a game over, then let the final scoreboard show up.
 
-- Do not cover the top right of the game at any point.
+- Have `cg_drawIdentifier 1` set at all times, this helps prevent splicing. Do not cover any portion of this identifier at any point.
+
 </details>
 
 ## Black Ops II
