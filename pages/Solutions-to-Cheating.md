@@ -61,7 +61,7 @@ The following things have also been added:
 
 - At the end of your game, show the scoreboard at least once. If your game ends to a game over, then let the final scoreboard show up.
 
-- Have `cg_drawIdentifier 1` set at all times, this helps prevent splicing. Do not cover any portion of this identifier at any point.
+- Have `cg_drawIdentifier 1` set at all times, do not cover the top right of the game or any part of the identifier at all.
 
 </details>
 
@@ -70,8 +70,9 @@ The following things have also been added:
   <summary>Click to view.</summary>
 
 - Use the latest version of Plutonium, it has the feature for checksums which is important.
-- Use a patch that forces the flashing of the patch checksums or toggling of `cg_drawChecksums`.
-- Any patches that are unknown should be an instant game dismissal, as any unknown patch can do anything (as an example, survival map trade luck patches are out there, so this is important), so only use the patch that is trusted.
+- Have `cg_drawIdentifier 1` set at all times (unless the patch you use forces this on), do not cover the top right of the game or any part of the identifier at all.
+- Ideally, use a patch that forces the flashing of the patch checksums or toggling of `cg_drawChecksums`.
+- Any patches that are unknown should be an instant game dismissal, as any unknown patch can do anything, so only use patches that are trusted.
 
 </details>
 
@@ -80,9 +81,11 @@ The following things have also been added:
 <details>
   <summary>Click to view.</summary>
 
-A custom [BOIII](https://github.com/Ezz-lol/boiii-free) client would be the best approach, with the following checks in place:
+- Use [BOIII Community](https://gitlab.com/boiii-community/BOIII-Community), it prevents splicing as it has unique game ids on the screen at all times.
+- Do not cover the top left of the game at any point, the entire game id must be visible at all times.
 
-- Overall GSC checksums like Plutonium currently has.
+Something that may come in the future to BOIII Community:
+- Game checksums like Plutonium currently has.
 - Stop abuse of Dvars/Commands, only allow certain ones that are harmless
 - Check the game executable for modification
 - Prevent GSC injection
