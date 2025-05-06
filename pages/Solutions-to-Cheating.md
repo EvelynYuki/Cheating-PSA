@@ -63,6 +63,8 @@ The following things have also been added:
 
 - Have `cg_drawIdentifier 1` set at all times, do not cover the top right of the game or any part of the identifier at all.
 
+- Set the `cg_debugInfoCornerOffset` dvar to `0 20` so that the identifier is not covered by the checksums, fps, etc.
+
 </details>
 
 ## Black Ops II
