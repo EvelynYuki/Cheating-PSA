@@ -6,12 +6,12 @@ The following commands/Dvars can be modified or used to cheat:
 
 | Name                            |                                                         Description                                                         |
 | :------------------------------ | :-------------------------------------------------------------------------------------------------------------------------: |
-| `con_gameMsgWindow0MsgTime`     |                        The amount of time that god mode and other printed messages will appear for.                         |
 | `sv_cheats`                     |                                          Toggles the use of cheats like god mode.                                           |
 | `magic_chest_movable`           |                                           Determines if the box can move or not.                                            |
 | `ai_disableSpawn`               |                                              Stops the zombies from spawning.                                               |
 | `zombie_reachin_freq`           |                               How often the zombies can reach through a window and slap you.                                |
 | `zombie_taunt_freq`             |                          How often the zombies will taunt at the window after ripping a part off.                           |
+| `con_gameMsgWindow0MsgTime`     |                        The amount of time that god mode and other printed messages will appear for.                         |
 | `player_reviveTriggerRadius`    |                                    The radius of which you can revive another player at.                                    |
 | `g_speed`                       |                                        The speed of how quickly you can move around.                                        |
 | `timescale`                     |                                   Speeds up both the server and client side of the game.                                    |
@@ -35,6 +35,7 @@ The following commands/Dvars can be modified or used to cheat:
 | `perk_sprintRecoveryMultiplier` |                  Multiplier for the sprint recovery time, can allow you to sprint again in a shorter time.                  |
 | `perk_weapSwitchMultiplier`     |                                            Multiplier for weapon switching time.                                            |
 | `perk_weapMeleeMultiplier`      |                                            Multiplier for knifing recovery time.                                            |
+| `loadzone`                      |     Loads a fastfile at any point in the game, does not hot-reload GSC or CSC scripts but can hot-reload other assets.      |
 
 All of these commands are cheat protected on Plutonium, and if using the community patch then an indicator is displayed when cheats have been toggled on at all during a game.
 

@@ -3,51 +3,52 @@
 ## Dvars/Commands
 The following commands/Dvars can be modified or used to cheat:
 
-| Name                             |                                                              Description                                                              |
-| :------------------------------- | :-----------------------------------------------------------------------------------------------------------------------------------: |
-| `cl_noprint`                     |                                     Stops printing on the screen when certain commands are used.                                      |
-| `sv_cheats`                      | Toggles the use of cheats like god mode. On solo this is set to `1` by default, however on Plutonium it is set to `0` no matter what. |
-| `magic_chest_movable`            |                            Determines if the box can move or not. This is set to `0` on Nacht Der Untoten.                            |
-| `ai_disableSpawn`                |                                                   Stops the zombies from spawning.                                                    |
-| `zombie_reachin_freq`            |                                    How often the zombies can reach through a window and slap you.                                     |
-| `zombie_taunt_freq`              |                               How often the zombies will taunt at the window after ripping a part off.                                |
-| `cg_hudDamageIconTime`           |                                          How long the damage indicator is on the screen for.                                          |
-| `player_reviveTriggerRadius`     |                                         The radius of which you can revive another player at.                                         |
-| `g_speed`                        |                                             The speed of how quickly you can move around.                                             |
-| `sv_fps`                         |                            The rate that the internal server updates at, the client does not get affected.                            |
-| `timescale`                      |                                        Speeds up both the server and client side of the game.                                         |
-| `ai_corpseCount`                 |      Controls the amount of corpses that can be on the map at one time. This can be as low as `3` with the "Corpse Size" option.      |
-| `difficultyEasy`                 |           Sets your difficulty to "Recruit", this makes you take less trap damage but makes your health regenerate slower.            |
-| `difficultyHard`                 |      Sets your difficulty to "Hardened", this makes you take slightly more trap damage but makes your health regenerate faster.       |
-| `difficultyFu`                   |      Sets your difficulty to "Veteran", this makes you take a lot more trap damage but makes your health regenerate way faster.       |
-| `developer_script`               |                 Toggles specific code that was left in by the developers for debugging, but can be abused by players.                 |
-| `scr_force_weapon`               |                  Sets the weapon you want out of the box, this is only usable when `developer_script` is set to `1`.                  |
-| `scr_force_quantum_bomb_result`  |             Sets the result you want out of the QEDs on Moon, this is only usable when `developer_script` is set to `1`.              |
-| `g_banzai_player_fov_buffer`     |           Determines the fraction of a player's FOV that the game uses to determine if a zombie should despawn by distance.           |
-| `jump_height`                    |                                               The height that the player will jump at.                                                |
-| `jump_stepSize`                  |                                     The max you can step up to the top of a jump arc or platform.                                     |
-| `cl_dtpHoldTime`                 |                      The amount of milliseconds you must hold the `Change Stance` key in order to dolphin dive.                       |
-| `dtp_exhaustion_window`          |                                    The amount of milliseconds you must wait to dolphin dive again.                                    |
-| `dtp_fall_damage_max_height`     |                                    The max height you must dolphin dive from to take fall damage.                                     |
-| `dtp_fall_damage_min_height`     |                  The min height you must dolphin dive from to take fall damage, PHD Flopper will also activate here.                  |
-| `dtp_min_speed`                  |                             The minimum speed you must be running at to start or sustain a dolphin dive.                              |
-| `dtp_new_trajectory`             |                                          Toggles the new dolphin diving trajectory equation.                                          |
-| `dtp_new_trajectory_multiplier`  |                                              The multiplier for the new dive trajectory.                                              |
-| `dtp_post_move_pause`            |                                 The amount of milliseconds that you can not move for after flopping.                                  |
-| `dtp_startup_delay`              |                              Determines how long the player has to sprint for in order to dolphin dive.                               |
-| `ai_meleeRange`                  |                                  Affects the distance that hellhounds and other AI can hit you from.                                  |
-| `scr_dog_run_distance`           |                                       The range at which hellhounds will start running at you.                                        |
-| `scr_dog_health_walk_multiplier` |                                      Health multiplier for when hellhounds start running at you.                                      |
-| `factoryAftereffectOverride`     |                                          Controls the teleporter after effect on Der Riese.                                           |
-| `theaterAftereffectOverride`     |                                        Controls the teleporter after effect on Kino Der Toten.                                        |
-| `zombie_unlock_all`              |                       When set to anything above `0` on some maps, you can buy any door without losing points.                        |
-| `player_clipSizeMultiplier`      |                   Allows you to get more ammo in your weapons, can still be missed if you are not paying attention.                   |
-| `perk_weapReloadMultiplier`      |                       Secondary multiplier for speed cola, can be used to reload faster in certain situations.                        |
-| `perk_weapRateMultiplier`        |                    Secondary multiplier for double tap, can be used to shoot faster by a lot or by a small amount.                    |
-| `perk_sprintRecoveryMultiplier`  |                       Multiplier for the sprint recovery time, can allow you to sprint again in a shorter time.                       |
-| `perk_weapSwitchMultiplier`      |                                                 Multiplier for weapon switching time.                                                 |
-| `perk_weapMeleeMultiplier`       |                                                 Multiplier for knifing recovery time.                                                 |
-| `player_burstFireCooldown`       |                                      The cooldown between each semi automatic weapon burst fire.                                      |
+| Name                             |                                                         Description                                                         |
+| :------------------------------- | :-------------------------------------------------------------------------------------------------------------------------: |
+| `cl_noprint`                     |                                Stops printing on the screen when certain commands are used.                                 |
+| `sv_cheats`                      |                                          Toggles the use of cheats like god mode.                                           |
+| `magic_chest_movable`            |                       Determines if the box can move or not. This is set to `0` on Nacht Der Untoten.                       |
+| `ai_disableSpawn`                |                                              Stops the zombies from spawning.                                               |
+| `zombie_reachin_freq`            |                               How often the zombies can reach through a window and slap you.                                |
+| `zombie_taunt_freq`              |                          How often the zombies will taunt at the window after ripping a part off.                           |
+| `cg_hudDamageIconTime`           |                                     How long the damage indicator is on the screen for.                                     |
+| `player_reviveTriggerRadius`     |                                    The radius of which you can revive another player at.                                    |
+| `g_speed`                        |                                        The speed of how quickly you can move around.                                        |
+| `sv_fps`                         |                       The rate that the internal server updates at, the client does not get affected.                       |
+| `timescale`                      |                                   Speeds up both the server and client side of the game.                                    |
+| `ai_corpseCount`                 | Controls the amount of corpses that can be on the map at one time. This can be as low as `3` with the "Corpse Size" option. |
+| `difficultyEasy`                 |      Sets your difficulty to "Recruit", this makes you take less trap damage but makes your health regenerate slower.       |
+| `difficultyHard`                 | Sets your difficulty to "Hardened", this makes you take slightly more trap damage but makes your health regenerate faster.  |
+| `difficultyFu`                   | Sets your difficulty to "Veteran", this makes you take a lot more trap damage but makes your health regenerate way faster.  |
+| `developer_script`               |            Toggles specific code that was left in by the developers for debugging, but can be abused by players.            |
+| `scr_force_weapon`               |             Sets the weapon you want out of the box, this is only usable when `developer_script` is set to `1`.             |
+| `scr_force_quantum_bomb_result`  |        Sets the result you want out of the QEDs on Moon, this is only usable when `developer_script` is set to `1`.         |
+| `g_banzai_player_fov_buffer`     |      Determines the fraction of a player's FOV that the game uses to determine if a zombie should despawn by distance.      |
+| `jump_height`                    |                                          The height that the player will jump at.                                           |
+| `jump_stepSize`                  |                                The max you can step up to the top of a jump arc or platform.                                |
+| `cl_dtpHoldTime`                 |                 The amount of milliseconds you must hold the `Change Stance` key in order to dolphin dive.                  |
+| `dtp_exhaustion_window`          |                               The amount of milliseconds you must wait to dolphin dive again.                               |
+| `dtp_fall_damage_max_height`     |                               The max height you must dolphin dive from to take fall damage.                                |
+| `dtp_fall_damage_min_height`     |             The min height you must dolphin dive from to take fall damage, PHD Flopper will also activate here.             |
+| `dtp_min_speed`                  |                        The minimum speed you must be running at to start or sustain a dolphin dive.                         |
+| `dtp_new_trajectory`             |                                     Toggles the new dolphin diving trajectory equation.                                     |
+| `dtp_new_trajectory_multiplier`  |                                         The multiplier for the new dive trajectory.                                         |
+| `dtp_post_move_pause`            |                            The amount of milliseconds that you can not move for after flopping.                             |
+| `dtp_startup_delay`              |                         Determines how long the player has to sprint for in order to dolphin dive.                          |
+| `ai_meleeRange`                  |                             Affects the distance that hellhounds and other AI can hit you from.                             |
+| `scr_dog_run_distance`           |                                  The range at which hellhounds will start running at you.                                   |
+| `scr_dog_health_walk_multiplier` |                                 Health multiplier for when hellhounds start running at you.                                 |
+| `factoryAftereffectOverride`     |                                     Controls the teleporter after effect on Der Riese.                                      |
+| `theaterAftereffectOverride`     |                                   Controls the teleporter after effect on Kino Der Toten.                                   |
+| `zombie_unlock_all`              |                  When set to anything above `0` on some maps, you can buy any door without losing points.                   |
+| `player_clipSizeMultiplier`      |              Allows you to get more ammo in your weapons, can still be missed if you are not paying attention.              |
+| `perk_weapReloadMultiplier`      |                  Secondary multiplier for speed cola, can be used to reload faster in certain situations.                   |
+| `perk_weapRateMultiplier`        |               Secondary multiplier for double tap, can be used to shoot faster by a lot or by a small amount.               |
+| `perk_sprintRecoveryMultiplier`  |                  Multiplier for the sprint recovery time, can allow you to sprint again in a shorter time.                  |
+| `perk_weapSwitchMultiplier`      |                                            Multiplier for weapon switching time.                                            |
+| `perk_weapMeleeMultiplier`       |                                            Multiplier for knifing recovery time.                                            |
+| `player_burstFireCooldown`       |                                 The cooldown between each semi automatic weapon burst fire.                                 |
+| `loadzone`                       |     Loads a fastfile at any point in the game, does not hot-reload GSC or CSC scripts but can hot-reload other assets.      |
 
 All of these commands are cheat protected on Plutonium. A `*` indicator will be on the top right of the scoreboard or pause menu when cheats have been toggled on at all during a game.
 
