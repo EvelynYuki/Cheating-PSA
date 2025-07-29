@@ -83,14 +83,10 @@ The following things have also been added:
 <details>
   <summary>Click to view.</summary>
 
-- Use [BOIII Community](https://gitlab.com/boiii-community/BOIII-Community), it prevents splicing as it has unique game ids on the screen at all times.
+- Use [BOIII Community](https://gitlab.com/BOIII-Community/BOIII-Community), it prevents splicing and unwanted patching via the top left text.
 - Do not cover the top left of the game at any point, the entire game id must be visible at all times.
 
 Something that may come in the future to BOIII Community:
-- Game checksums like Plutonium currently has.
-- Stop abuse of Dvars/Commands, only allow certain ones that are harmless
-- Check the game executable for modification
-- Prevent GSC injection
 - Prevent memory writing/reading, but allow verified programs like [LiveSplit](https://livesplit.org/) to read from memory.
 
 </details>
