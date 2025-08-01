@@ -44,26 +44,23 @@ Right now, this game is waiting for Plutonium to add the checksum features to T4
 <details>
   <summary>Click to view.</summary>
   
-Requiring Plutonium is going to be the only good way to verify games for reasons explained below.
+Requiring Plutonium is going to be the only way to verify games for reasons explained below.
 
 As of [r4811](https://plutonium.pw/docs/changelog/#r4811---t5-refactor), Plutonium for BO1 has been redone, and all issues that made the client not legit for runs in the past have been fixed.
 
 The following things have also been added:
 
-- `cg_drawChecksums` command, this will take all of the files loaded by the game and create unique hashes based on that information, this can verify if a player is patching at all, running a mod through the client, or running verified patches too, for example animated camo patches.
-- Dvar/Command protection is in place now for everything that is listed here, they now require `sv_cheats` to be enabled in order to be used, and is reset once that command is toggled off.
-	- In the pause menu and the scoreboard menu, an indicator will appear if `sv_cheats` is ever enabled during a game. 
+- `cg_flashScriptHashes` command, will list off every new/edited GSC script and its CRC32 checksum.
+- Cheat state, will flag if certain dvars or commands are used.
+	- In the pause menu and the scoreboard menu, an indicator will appear if `sv_cheats` is ever enabled during a game.
 
 #### What players need to do
 
-- Display the checksums at the start of each game at the very least. You can do this by setting a toggle bind for checksums in your Plutonium config at `%LocalAppData%\Plutonium\storage\t5\players\config.cfg`.
-  - Bind: `bind KEY "toggle cg_drawChecksums 0 1"`
+- Put these two lines in the console:
+  - `cg_flashScriptHashes 1`
+  - `cg_drawIdentifier 1`
 
 - At the end of your game, show the scoreboard at least once. If your game ends to a game over, then let the final scoreboard show up.
-
-- Have `cg_drawIdentifier 1` set at all times, do not cover the top right of the game or any part of the identifier at all.
-
-- Set the `cg_debugInfoCornerOffset` dvar to `0 20` so that the identifier is not covered by the checksums, fps, etc.
 
 </details>
 
