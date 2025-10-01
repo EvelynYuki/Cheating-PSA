@@ -1,5 +1,5 @@
  # Black Ops II - Cheating
-Since this game has a small amount of obvious methods, which are able to be made into stealth methods anyways, I have decided to combine them into one place.
+Since this game has a small amount of obvious methods, which are able to be made into stealth methods anyways, they have been combined into one place.
 
 ## Dvars/Commands
 The following commands/Dvars can be modified or used to cheat:
@@ -55,10 +55,10 @@ The community has created patches that have legitimate use cases such as automat
 > This is detectable via the [Plutonium Checksums](Plutonium-Checksums.md) feature.
 
 > [!CAUTION]
-> Unofficial versions of community patches can include more than just what the base patch has, such as modified luck on many aspects of the game.
+> Unofficial/modified versions of community patches can include more than just what the base patch has, such as modified luck on many aspects of the game.
 
 ## Custom Patches/Scripts
-A player can create their own scripts and put them into the scripts folder in order to modify how the base game works.
+A player can create their own scripts and put them in the scripts folder in order to modify how the base game works.
 
 > [!CAUTION]
 > On versions of Black Ops II that do not contain the checksums feature, this is undetectable.
@@ -78,7 +78,7 @@ This refers to the use of external programs to write to the command buffer to ei
 The game executable itself can be modified to gain an advantage.
 
 > [!TIP]
-> Luckily, the exact same game executable is provided by Plutonium every time. Redacted also uses the same executables, so this is detectable by simply checking the hash.
+> Luckily, the exact same game executable is provided by Plutonium every time.
 
 > [!CAUTION]
 > This can lead to a multitude of changes that are not possible via a patch.
