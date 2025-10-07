@@ -11,4 +11,4 @@ There are many tools that exist for decompressing and recompressing these files,
 
 Some tools do not have that problem at all, such as [OpenAssetTools](https://openassettools.dev), which allows you to create new fastfiles based on any original game file, avoiding broken assets.
 
-# [Next Page: Definitions - Plutonium Checksums](Plutonium-Checksums.md)
+# [Next Page: Definitions - Plutonium](Plutonium.md)

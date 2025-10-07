@@ -21,10 +21,11 @@ The following clients have these (and potentially more):
 
 Requiring Plutonium is the only way to verify these games because the anticheat measures are a client-specific feature.
 
-The following things must be set:
+The following things must be done:
 
-- Ensure `cg_flashScriptHashes 1` is set, this will not change unless you modify it
-- Ensure `cg_drawIdentifier 1` is set, as this prevents splicing.
+- Ensure `cg_flashScriptHashes 1` is set, this is a one time thing and will not change unless you lose your config.
+- Ensure `cg_drawIdentifier 1` is set, as this prevents splicing, this is a one time thing and will not change unless you lose your config.
+- Run the `flashScriptHashes 1` command at the end of your game if you do not game over, this is to prevent deeper modification of the game.
 - At the end of your game, show the scoreboard at least once. If your game ends to a game over, then let the final scoreboard show up.
 
 If the top right displays `Mod loaded` text with a `*` symbol at the end, that game is not legit because that symbol is the "cheat state" which catches a lot more than just splicing and patching, quite literally hundreds of commands.

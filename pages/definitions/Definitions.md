@@ -4,4 +4,4 @@ Below are pages that explain what certain things are that are mentioned througho
 
 - [Dvars/Commands](Dvars.md)
 - [Fastfiles](Fastfiles.md)
-- [Plutonium Checksums](Plutonium-Checksums.md)
+- [Plutonium](Plutonium.md)

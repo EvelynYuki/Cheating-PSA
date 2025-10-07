@@ -6,11 +6,17 @@ This makes you invincible and unable to take any form of damage. Damage indicato
 > [!TIP]
 > You can toggle god mode with the `god` command.
 
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
 ## Demi God Mode
 This works exactly how the normal god mode does, except you will receive the damage indicators.
 
 > [!TIP]
 > You can toggle demi god mode with the `demigod` command.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 ## No Target
 This toggles the targeting of zombies to a player.
@@ -18,13 +24,19 @@ This toggles the targeting of zombies to a player.
 > [!TIP]
 > You can toggle demi god mode with the `notarget` command.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > This affects monkey bombs, as it will make zombies target them faster.
 
 ## Mods
 The ingame mod system transfers certain aspects of custom maps to normal zombies maps.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > While obvious on some stuff, this can easily be abused as a form of stealth cheating.
 
 # [Next Page: World at War - Stealth Cheating](./Stealth-Cheating.md)

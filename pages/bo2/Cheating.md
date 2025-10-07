@@ -43,31 +43,31 @@ All of these commands are cheat protected on Plutonium, and if using the communi
 No printing refers to setting the Dvar `con_gameMsgWindow0MsgTime` to `0`, this removes any on screen messages such as god mode toggle states.
 
 > [!TIP]
-> The state of this is not retained in demos, likely because they are client based Dvars and not server based.
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
-> [!CAUTION]
-> This makes it impossible to know if someone is using God Mode.
+> [!WARNING]
+> This makes it impossible to know if someone is using God Mode or other commnads that show up.
 
 ## Modification of Community Patches
 The community has created patches that have legitimate use cases such as automatic timers, however there are recompiled versions of them floating around that contain ways to cheat, such as increased box luck on survival maps.
 
 > [!TIP]
-> This is detectable via the [Plutonium Checksums](Plutonium-Checksums.md) feature.
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
-> [!CAUTION]
+> [!WARNING]
 > Unofficial/modified versions of community patches can include more than just what the base patch has, such as modified luck on many aspects of the game.
 
 ## Custom Patches/Scripts
 A player can create their own scripts and put them in the scripts folder in order to modify how the base game works.
 
-> [!CAUTION]
-> On versions of Black Ops II that do not contain the checksums feature, this is undetectable.
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 ## Dvar/Command Writing
 This refers to the use of external programs to write to the command buffer to either set a certain Dvar to a custom value or run a certain command.
 
 > [!TIP]
-> Some patches will detect when certain Dvars are changed, such as `sv_cheats`.
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 > [!CAUTION]
 > The god mode state can be activated via a script.
@@ -78,13 +78,16 @@ This refers to the use of external programs to write to the command buffer to ei
 The game executable itself can be modified to gain an advantage.
 
 > [!TIP]
-> Luckily, the exact same game executable is provided by Plutonium every time.
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 > [!CAUTION]
 > This can lead to a multitude of changes that are not possible via a patch.
 
 ## Extra Files in Zone Folder
 Any extra files in the zone folder and its subdirectories are a threat to integrity, as the game can be told to load them by third party tools.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 > [!CAUTION]
 > An extra file can be any file type, it does not have to be a fastfile, even something as small as a PNG file can be a threat because there are ways of hiding extra data in completely normal looking files.

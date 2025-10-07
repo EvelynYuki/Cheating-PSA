@@ -1,21 +1,25 @@
 # Cheating-PSA
 Important information about cheating in various Call of Duty Zombies titles regarding world record runs.
 
-Last Updated: 9/30/2025
+Last Updated: 10/7/2025
 
 Published: 2/16/2025
 
-> [!WARNING]
+> [!CAUTION]
 > This page may not always be up to date as many cheating methods are often discovered in private. If a game is missing, then it is likely that game has not been looked into.
 > 
 > Furthermore, solutions can change slightly due to how situations within games change, however are mostly rock solid.
 
 ## Introduction
-This page aims to make people in the community aware that all Call of Duty Zombies games are at risk of cheating methods that are both obvious and undetectable. The intention is not to provide ways to cheat, but to make people aware of them and how they work, and what the proper solution for each game should be.
+This page aims to make people in the community aware that all Call of Duty Zombies games are at risk of cheating methods that are both obvious and undetectable.
 
-### If you are only interested in the solutions to cheating, [click here](/pages/Solutions-to-Cheating.md).
+The intention is not to provide ways to cheat, but to make people aware of them and how they work, and what the proper solution for each game is.
 
-### Otherwise, [click here](/pages/definitions/Definitions.md) to start reading up on everything.
+This page contains methods that have been used in many games before, however which games are not disclosed here.
+
+### If you are only interested in the solutions, [click here](/pages/Solutions-to-Cheating.md).
+
+### Otherwise, [click here](/pages/definitions/Definitions.md).
 
 ## Table of Contents
 - [Important Definitions](/pages/definitions/Definitions.md)

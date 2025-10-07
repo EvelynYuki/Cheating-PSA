@@ -6,6 +6,7 @@ The following commands/Dvars can be modified or used to cheat:
 | Name                             |                                                         Description                                                         |
 | :------------------------------- | :-------------------------------------------------------------------------------------------------------------------------: |
 | `cl_noprint`                     |                                Stops printing on the screen when certain commands are used.                                 |
+| `cl_nodelta`                    |                               Stops sending snapshot info to the server, increases reset time.                               |
 | `sv_cheats`                      |                                          Toggles the use of cheats like god mode.                                           |
 | `magic_chest_movable`            |                       Determines if the box can move or not. This is set to `0` on Nacht Der Untoten.                       |
 | `ai_disableSpawn`                |                                              Stops the zombies from spawning.                                               |
@@ -55,11 +56,17 @@ All of these commands are cheat protected on Plutonium. A `*` indicator will be 
 ## No Printing
 No printing refers to setting the Dvar `cl_noprint` to `1`, this removes any on screen messages such as god mode toggle states.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > This makes it impossible to know if someone is using God Mode, Demi God Mode, or No Target.
 
 ## Ingame Save States
 The game has a command called `devsave` that saves the exact state of a game at any certain point, however the entity counter does not reset back to what it was.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 > [!WARNING]
 > This can be detected if the game is being streamed live. However if the game is played offline, combined with no printing, this is impossible to detect.
@@ -70,13 +77,19 @@ This refers to the use of Game Mod combined with a custom fastfile in the form o
 > [!TIP]
 > This can be detected by watching how a player launches the game. It must be via the game's executable file.
 
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
 > [!WARNING]
 > This is not a perfect method of cheating due to how much gets changed with Game Mod. However, since the project is fully open source, a custom version of Game Mod can be built to remove the things that make it obvious that someone is using it.
 
 ## Stealth Patching - DLL Injection
 This refers to the end of the last point of a modified Game Mod DLL with everything except the map override fastfile loading removed.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > This DLL can be injected at any point in the game and the custom fastfile can be swapped out/in at any point.
 >
 > The only way to detect this is via an external program checking the game's memory and loaded DLL files.
@@ -86,19 +99,28 @@ There exists tools to compile a new fastfile while including all the assets from
 
 This keeps animations and sounds intact.
 
-> [!CAUTION]
-> The file size of this will be lower, effectively reducing any ingame errors such as box error.
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
+> The file size of this will be lower, potentially reducing any ingame errors such as box error.
 
 ## Dvar/Command Writing
 This refers to the use of external programs to write to the command buffer, to either set a certain Dvar or run a certain command.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > The only way to detect this is via an external program checking the game's memory.
 
 ## Zolfernos
 Zolfernos is a trainer for Black Ops Zombies, it allows you to write to memory on a multitude of different levels, such as toggling god mode with no indicator.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > This is undetectable and changes multiple aspects of the game.
 
 ## Custom BGamer Launchers
@@ -110,7 +132,10 @@ Launching the game from certain BGamer launchers that have been modified by play
 ## Custom Game Executables
 The game executable itself can be modified to gain an advantage.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > This can lead to a multitude of changes that are not possible via a patch.
 > 
 > The only way to detect this is via an external program checking the memory size of the executable.
@@ -118,7 +143,10 @@ The game executable itself can be modified to gain an advantage.
 ## Extra Files in Zone Folder
 Any extra files in the zone folder and its subdirectories are a threat to integrity, as the game can be told to load them by third party tools.
 
-> [!CAUTION]
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+> [!WARNING]
 > An extra file can be any file type, it does not have to be a fastfile, even something as small as a PNG file can be a threat because there are ways of hiding extra data in completely normal looking files.
 > 
 > This includes the `frontend_patch.ff` file from Game Mod, as that can be modified and loaded with a map's fastfiles.
@@ -130,13 +158,16 @@ Console can have stealth patches via GSC injector mod menus, but modifying the s
 > This is impossible to detect, as console can not have a reliable anticheat.
 
 ## Shader Warming
-Shader warming can be used to splice a raw session or run very easily, as it is a completely static screen.
+Shader warming can be used to splice a raw session or run very easily, as it is a completely static black screen.
 
 > [!TIP]
-> There is a very simple solution to this, ban Shader Warming.
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 ## Patch Insertion Programs
 Players have created programs to place both modified and vanilla fastfiles in the `zone` folder.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
 
 > [!WARNING]
 > This does appear to place vanilla files into the game if a player selects it. However, I must reiterate that vanilla fastfiles can be modified with zero indication that they've been modified.
