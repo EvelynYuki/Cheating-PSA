@@ -3,6 +3,9 @@ Plutonium is a client that improves the security of the game and adds quality of
 
 On the latest version of Plutonium, the following features exist:
 
+> [!CAUTION]
+> It should go without saying that obscuring any of this information is not acceptable.
+
 - `cg_drawIdentifier` dvar, once set to `1` this will display identifying information to prevent splicing.
   - Said information is the following, listed in order as it's seen on the screen, from left to right:
     - Current Unix time
@@ -23,6 +26,7 @@ On the latest version of Plutonium, the following features exist:
 
 - When `sv_cheats` is toggled, the top right of the screen will display `Mod loaded: *` until you change maps completely, it will not remove itself via the `fast_restart` command.
   - This quite literally protects against hundreds of things that were left in the base game, do not ask "what exactly did they do" if someone is called out for that, because its impossible to know, its a simple yes or no answer to if they are using certain cheating methods.
+  - Will also show up if a player attempts to do certain things, such as loading a fastfile mid game.
 
 ## Game Code Hashes
 As of Plutonium r5124, the following information will be displayed at the end of `flashScriptHashes`:
