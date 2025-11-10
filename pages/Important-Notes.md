@@ -15,4 +15,12 @@ With it you can extract information from the game, such as the next special roun
 > [!CAUTION]
 > This is undetectable without the use of a third party program searching for it. You could also protect the game's memory externally, but that could potentially cause issues for any community made tools.
 
+## Modifying Date Modified
+You are able to edit the date modified values of a file with a Powershell command, while that will not be provided here, a simple ChatGPT prompt can be used to obtain it.
+
+## Modifying File Sizes
+You are able to inflate/deflate file sizes to make a file appear as if they were the original.
+
+Combined with the previous note, this makes showing any type of file to prove integrity irrelevant.
+
 # [Next Page: The Solutions to Cheating in Zombies](Solutions-to-Cheating.md)
