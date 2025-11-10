@@ -4,6 +4,14 @@ Plutonium is a client that improves the security of the game and adds quality of
 On the latest version of Plutonium, the following features exist:
 
 - `cg_drawIdentifier` dvar, once set to `1` this will display identifying information to prevent splicing.
+  - Said information is the following, listed in order as it's seen on the screen, from left to right:
+    - Current Unix time
+    - Randomly generated value on-game-process-start
+    - Randomly generated value on-map-load
+    - UUID, generated every map-load/restart
+    - Client revision number
+    - User ID
+    - Session ID's generation time in Unix time
   - The dvar `cg_debugInfoCornerOffset` must not be set to less than `0 16` as it will obscure this information.
 
 - `flashScriptHashes` command, once set to `1` at the start of the game, the client will flash unique checksums of each new/edited GSC script loaded. When this is set to `2` it will flash every script loaded instead of what is different.
