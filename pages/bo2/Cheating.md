@@ -36,6 +36,7 @@ The following commands/Dvars can be modified or used to cheat:
 | `perk_weapSwitchMultiplier`     |                                            Multiplier for weapon switching time.                                            |
 | `perk_weapMeleeMultiplier`      |                                            Multiplier for knifing recovery time.                                            |
 | `loadzone`                      |     Loads a fastfile at any point in the game, does not hot-reload GSC or CSC scripts but can hot-reload other assets.      |
+| `loadgump`                      |         Loads a fastfile much like the `loadzone` command, however only one fastfile "gump" can be loaded at once.          |
 
 All of these commands are cheat protected on Plutonium, and if using the community patch then an indicator is displayed when cheats have been toggled on at all during a game.
 

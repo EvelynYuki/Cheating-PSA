@@ -6,7 +6,7 @@ The following commands/Dvars can be modified or used to cheat:
 | Name                             |                                                         Description                                                         |
 | :------------------------------- | :-------------------------------------------------------------------------------------------------------------------------: |
 | `cl_noprint`                     |                                Stops printing on the screen when certain commands are used.                                 |
-| `cl_nodelta`                    |                               Stops sending snapshot info to the server, increases reset time.                               |
+| `cl_nodelta`                     |                              Stops sending snapshot info to the server, increases reset time.                               |
 | `sv_cheats`                      |                                          Toggles the use of cheats like god mode.                                           |
 | `magic_chest_movable`            |                       Determines if the box can move or not. This is set to `0` on Nacht Der Untoten.                       |
 | `ai_disableSpawn`                |                                              Stops the zombies from spawning.                                               |
@@ -50,6 +50,8 @@ The following commands/Dvars can be modified or used to cheat:
 | `perk_weapMeleeMultiplier`       |                                            Multiplier for knifing recovery time.                                            |
 | `player_burstFireCooldown`       |                                 The cooldown between each semi automatic weapon burst fire.                                 |
 | `loadzone`                       |     Loads a fastfile at any point in the game, does not hot-reload GSC or CSC scripts but can hot-reload other assets.      |
+| `precachefastfile`               |                                     Loads a fastfile much like the `loadzone` command.                                      |
+| `loadgump`                       |         Loads a fastfile much like the `loadzone` command, however only one fastfile "gump" can be loaded at once.          |
 
 All of these commands are cheat protected on Plutonium. A `*` indicator will be on the top right of the scoreboard or pause menu when cheats have been toggled on at all during a game.
 
