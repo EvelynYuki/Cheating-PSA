@@ -153,6 +153,45 @@ Any extra files in the zone folder and its subdirectories are a threat to integr
 > 
 > This includes the `frontend_patch.ff` file from Game Mod, as that can be modified and loaded with a map's fastfiles.
 
+## Deleting Map Patch Files
+This does not require the use of any kind of tool. You can load any map even with it's `(map name)_patch.ff` file removed.
+
+This affects your reset time and a lot of other things across all maps, on some maps the effects are more prevelant than others, but on maps that it changes only an entity or two, and very small changes, it would be much more difficult to notice. In fact the community didn't notice when someone did this *by accident* on Moon.
+
+|      Map Name     | Entity difference without the patch |
+|:-----------------:|:-----------------------------------:|
+|   Kino Der Toten  |                10-11                |
+|       "FIVE"      |                21-22                |
+|     Ascension     |                 3-4                 |
+|        COTD       |                 8-9                 |
+|       Shang       |                 1-2                 |
+|        Moon       |                 2-3                 |
+| Nacht Der Untoten |                  0                  |
+|      Verruckt     |                  0                  |
+|    Shi No Numa    |                 2-3                 |
+|     Der Riese     |                  0                  |
+
+> [!TIP]
+> This is mainly only detectable via [Plutonium](../definitions/Plutonium.md), but again the maps it does not affect much on will be difficult to tell if done or not.
+
+## Manipulating the Drop Cycle with Cheat Engine
+THe drop cycle is a pre-determined array of drops that can be spawned, but there is a separate variable called `zombie_powerup_index` which you can use to find where you are at in the cycle, and also set whatever drop you want, assuming you know most of your drop cycle.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+## Manipulating the Box Cycle with Cheat Engine
+Much like the drop cycle, there is an index that you can set and it will set the next box location it moves to.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
+## Manipulating the Box Cycle with Cheat Engine
+Special rounds can also be changed with Cheat Engine, like the drop and box cycle indexes.
+
+> [!TIP]
+> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+
 ## Console Stealth Patching
 Console can have stealth patches via GSC injector mod menus, but modifying the script to not be a mod menu but something that would provide an advantage, such as a better setup.
 
