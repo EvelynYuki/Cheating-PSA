@@ -1,5 +1,5 @@
- # Black Ops II - Cheating
-Since this game has a small amount of obvious methods, which are able to be made into stealth methods anyways, they have been combined into one place.
+# Black Ops II
+Since this game has a small amount of obvious methods, which are all able to be made into stealth methods, they have been combined into one place.
 
 ## Dvars/Commands
 The following commands/Dvars can be modified or used to cheat:
@@ -44,7 +44,7 @@ All of these commands are cheat protected on Plutonium, and if using the communi
 No printing refers to setting the Dvar `con_gameMsgWindow0MsgTime` to `0`, this removes any on screen messages such as god mode toggle states.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This makes it impossible to know if someone is using God Mode or other commnads that show up.
@@ -53,7 +53,7 @@ No printing refers to setting the Dvar `con_gameMsgWindow0MsgTime` to `0`, this 
 The community has created patches that have legitimate use cases such as automatic timers, however there are recompiled versions of them floating around that contain ways to cheat, such as increased box luck on survival maps.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > Unofficial/modified versions of community patches can include more than just what the base patch has, such as modified luck on many aspects of the game.
@@ -62,13 +62,13 @@ The community has created patches that have legitimate use cases such as automat
 A player can create their own scripts and put them in the scripts folder in order to modify how the base game works.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 ## Dvar/Command Writing
 This refers to the use of external programs to write to the command buffer to either set a certain Dvar to a custom value or run a certain command.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!CAUTION]
 > The god mode state can be activated via a script.
@@ -79,7 +79,7 @@ This refers to the use of external programs to write to the command buffer to ei
 The game executable itself can be modified to gain an advantage.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!CAUTION]
 > This can lead to a multitude of changes that are not possible via a patch.
@@ -88,7 +88,7 @@ The game executable itself can be modified to gain an advantage.
 Any extra files in the zone folder and its subdirectories are a threat to integrity, as the game can be told to load them by third party tools.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!CAUTION]
 > An extra file can be any file type, it does not have to be a fastfile, even something as small as a PNG file can be a threat because there are ways of hiding extra data in completely normal looking files.
@@ -97,6 +97,24 @@ Any extra files in the zone folder and its subdirectories are a threat to integr
 Console can have stealth patches via GSC injector mod menus, but modifying the script to not be a mod menu but something that would provide an advantage, such as a better setup.
 
 > [!CAUTION]
-> This is impossible to detect, as console can not have a reliable anticheat.
+> This is impossible to detect, as console can not have reliable anti-cheating measures.
 
-# [Next Page: Black Ops III - Obvious Cheating](../bo3/Obvious-Cheating.md)
+## Manipulating the Drop Cycle with Cheat Engine
+THe drop cycle is a pre-determined array of drops that can be spawned, but there is a separate variable called `zombie_powerup_index` which you can use to find where you are at in the cycle, and also set whatever drop you want, assuming you know most of your drop cycle.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+## Manipulating the Box Cycle with Cheat Engine
+Much like the drop cycle, there is an index that you can set and it will set the next box location it moves to.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+## Manipulating Special Rounds with Cheat Engine
+Special rounds can also be changed with Cheat Engine, like the drop and box cycle indexes.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+# [Next Page: Black Ops III](/pages/Black-Ops-III.md)

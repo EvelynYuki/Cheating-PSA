@@ -1,6 +1,100 @@
-# Black Ops - Stealth Cheating
+# Black Ops
 
-## Dvars/Commands
+## Obvious Cheating
+<details>
+    <summary>Click to view.</summary>
+
+### God Mode
+This makes you invincible and unable to take any form of damage. Damage indicators will also not appear.
+
+> [!TIP]
+> You can toggle god mode with the `god` command.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+### Demi God Mode
+This works exactly how the normal god mode does, except you will receive the damage indicators.
+
+> [!TIP]
+> You can toggle demi god mode with the `demigod` command.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+### No Target
+This toggles all AI targeting of the player.
+
+> [!TIP]
+> You can toggle no target with the `notarget` command.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+> [!WARNING]
+> This affects monkey bombs and the upgraded crossbow, as it will make zombies target the weapon faster.
+
+### Common Zombie Patching
+This is referring to modification of `common_zombie_patch.ff`. Once this file is extracted with a certain extractor, the animation for drinking a perk will be reverted to the World at War animation.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+> [!WARNING]
+> There are publicly available tools that keep this animation intact once the fastfile is recompiled.
+
+### Map Patching
+This refers to modification of any fastfile with the naming scheme `(map_name)_patch.ff`. Once this file is extracted with an extractor, certain sounds when drinking perks will play twice.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+> [!WARNING]
+> This makes audio for games important.
+
+> [!WARNING]
+> There are publicly available tools that keep the sounds intact once the fastfile is recompiled.
+
+### Game Mod
+Game Mod is a mod loader for Black Ops, however heavily abused, and the source code is publicly available.
+
+> [!TIP]
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
+
+> [!WARNING]
+> Game Mod modifies the game in such a way that makes the game completely different, even with no mod loaded.
+> 
+> Explosives in certain situations will not damage you where in the base game it would.
+> 
+> You can have 4 Gersh Devices or 5 Frag Grenades.
+> 
+> Staminup works different, it is 1/3 the sprint difference.
+
+### Missing Starting Cutscene
+When you open the the base version of Black Ops, the "Treyarch/Activision presents" cutscene will appear, but on Game Mod this is completely removed.
+
+> [!TIP]
+> This can be detected by simply showing the intro cutscene, but would require the full session.
+
+### Mod Loaded Text
+When you load a map with a mod loaded, text will appear on the top right, displaying which mod is loaded.
+
+> [!WARNING]
+> If the top right is completely covered, this is a good indicator that they are using Game Mod.
+
+### Missing Hostname
+Missing hostname text on the scoreboard (typically `BlackOpsZombie` or `BGamerZombie` depending on how the game is played) indicates the use of Game Mod.
+
+> [!WARNING]
+> There are commands to bring this text back.
+
+</details>
+
+## Stealth Cheating
+<details>
+    <summary>Click to view.</summary>
+
+### Dvars/Commands
 The following commands/Dvars can be modified or used to cheat:
 
 | Name                             |                                                         Description                                                         |
@@ -55,105 +149,105 @@ The following commands/Dvars can be modified or used to cheat:
 
 All of these commands are cheat protected on Plutonium. A `*` indicator will be on the top right of the scoreboard or pause menu when cheats have been toggled on at all during a game.
 
-## No Printing
+### No Printing
 No printing refers to setting the Dvar `cl_noprint` to `1`, this removes any on screen messages such as god mode toggle states.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This makes it impossible to know if someone is using God Mode, Demi God Mode, or No Target.
 
-## Ingame Save States
+### Ingame Save States
 The game has a command called `devsave` that saves the exact state of a game at any certain point, however the entity counter does not reset back to what it was.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This can be detected if the game is being streamed live. However if the game is played offline, combined with no printing, this is impossible to detect.
 
-## Stealth Patching - Game Mod
+### Stealth Patching - Game Mod
 This refers to the use of Game Mod combined with a custom fastfile in the form of a map patch, but with the suffix `_override.ff` in the file name, instead of just `_patch.ff`.
 
 > [!TIP]
 > This can be detected by watching how a player launches the game. It must be via the game's executable file.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This is not a perfect method of cheating due to how much gets changed with Game Mod. However, since the project is fully open source, a custom version of Game Mod can be built to remove the things that make it obvious that someone is using it.
 
-## Stealth Patching - DLL Injection
+### Stealth Patching - DLL Injection
 This refers to the end of the last point of a modified Game Mod DLL with everything except the map override fastfile loading removed.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This DLL can be injected at any point in the game and the custom fastfile can be swapped out/in at any point.
 >
 > The only way to detect this is via an external program checking the game's memory and loaded DLL files.
 
-## Stealth Patching - Existing FF Modification
+### Stealth Patching - Existing FF Modification
 There exists tools to compile a new fastfile while including all the assets from an original game file.
 
 This keeps animations and sounds intact.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > The file size of this will be lower, potentially reducing any ingame errors such as box error.
 
-## Dvar/Command Writing
+### Dvar/Command Writing
 This refers to the use of external programs to write to the command buffer, to either set a certain Dvar or run a certain command.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > The only way to detect this is via an external program checking the game's memory.
 
-## Zolfernos
+### Zolfernos
 Zolfernos is a trainer for Black Ops Zombies, it allows you to write to memory on a multitude of different levels, such as toggling god mode with no indicator.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This is undetectable and changes multiple aspects of the game.
 
-## Custom BGamer Launchers
+### Custom BGamer Launchers
 Launching the game from certain BGamer launchers that have been modified by players is known to inject the Stealth Patch DLL mentioned [here](#stealth-patching---dll-injection).
 
 > [!WARNING]
 > This can be detected but there are ways to spoof the date modified. The estimated file size can remain the same as well as it doesn't take much to modify the launcher.
 
-## Custom Game Executables
+### Custom Game Executables
 The game executable itself can be modified to gain an advantage.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This can lead to a multitude of changes that are not possible via a patch.
 > 
 > The only way to detect this is via an external program checking the memory size of the executable.
 
-## Extra Files in Zone Folder
+### Extra Files in Zone Folder
 Any extra files in the zone folder and its subdirectories are a threat to integrity, as the game can be told to load them by third party tools.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > An extra file can be any file type, it does not have to be a fastfile, even something as small as a PNG file can be a threat because there are ways of hiding extra data in completely normal looking files.
 > 
 > This includes the `frontend_patch.ff` file from Game Mod, as that can be modified and loaded with a map's fastfiles.
 
-## Deleting Map Patch Files
+### Deleting Map Patch Files
 This does not require the use of any kind of tool. You can load any map even with it's `(map name)_patch.ff` file removed.
 
 This affects your reset time and a lot of other things across all maps, on some maps the effects are more prevelant than others, but on maps that it changes only an entity or two, and very small changes, it would be much more difficult to notice. In fact the community didn't notice when someone did this *by accident* on Moon.
@@ -172,47 +266,49 @@ This affects your reset time and a lot of other things across all maps, on some 
 |     Der Riese     |                  0                  |
 
 > [!TIP]
-> This is mainly only detectable via [Plutonium](../definitions/Plutonium.md), but again the maps it does not affect much on will be difficult to tell if done or not.
+> This is mainly only detectable via [Plutonium](/pages/Definitions.md#plutonium), but again the maps it does not affect much on will be difficult to tell if done or not.
 
-## Manipulating the Drop Cycle with Cheat Engine
+### Manipulating the Drop Cycle with Cheat Engine
 THe drop cycle is a pre-determined array of drops that can be spawned, but there is a separate variable called `zombie_powerup_index` which you can use to find where you are at in the cycle, and also set whatever drop you want, assuming you know most of your drop cycle.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
-## Manipulating the Box Cycle with Cheat Engine
+### Manipulating the Box Cycle with Cheat Engine
 Much like the drop cycle, there is an index that you can set and it will set the next box location it moves to.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
-## Manipulating the Box Cycle with Cheat Engine
+### Manipulating Special Rounds with Cheat Engine
 Special rounds can also be changed with Cheat Engine, like the drop and box cycle indexes.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
-## Console Stealth Patching
+### Console Stealth Patching
 Console can have stealth patches via GSC injector mod menus, but modifying the script to not be a mod menu but something that would provide an advantage, such as a better setup.
 
 > [!CAUTION]
-> This is impossible to detect, as console can not have a reliable anticheat.
+> This is impossible to detect, as console can not have reliable anti-cheating measures.
 
-## Shader Warming
+### Shader Warming
 Shader warming can be used to splice a raw session or run very easily, as it is a completely static black screen.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
-## Patch Insertion Programs
+### Patch Insertion Programs
 Players have created programs to place both modified and vanilla fastfiles in the `zone` folder.
 
 > [!TIP]
-> This is only detectable via [Plutonium](../definitions/Plutonium.md).
+> This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
 > [!WARNING]
 > This does appear to place vanilla files into the game if a player selects it. However, I must reiterate that vanilla fastfiles can be modified with zero indication that they've been modified.
 >
 > This is a semi private tool, you have no idea whats in the fastfiles from it. Any tool that does this can put any kind of patch in the game.
 
-# [Next Page: Black Ops II - Cheating](../bo2/Cheating.md)
+</details>
+
+## [Next Page: Black Ops II](/pages/Black-Ops-II.md)

@@ -1,43 +1,25 @@
 # Solutions to Cheating
-With all of this information taken into account, there is the solution for each game.
-
-## Preventing Splicing
-This is probably one of the longest standing cheating issues in zombies.
-
-The bare minimum is to use a client that contains identifying information about the current game being played, at the minimum it should display the following on screen:
-
-- Current map-load unix timestamp - refreshes every map-load/restart
-- Random unique ID - refreshes every map-load/restart
-- Current unix timestamp - constantly updating
-
-The following clients have these (and potentially more):
-- [Plutonium (WAW, BO1 & BO2)](https://plutonium.pw)
-- [BOIII Community (BO3)](https://gitlab.com/boiii-community/BOIII-Community)
+With all of this information taken into account, there is a proper solution for each game.
 
 ## World at War - Black Ops - Black Ops II
+Requiring Plutonium is the only way to verify these games, because proper anti-cheating measures are only on that client.
 
-<details>
-  <summary>Click to view.</summary>
+- ### World at War: It is a rule that you must play with the [Community Patch](https://gitlab.com/EvelynYuki/WAW-Community-Patch) on Plutonium, which does everything for you.
 
-Requiring Plutonium is the only way to verify these games because the anticheat measures are a client-specific feature.
+- ### Black Ops II: It is a rule that you must play with the [B2OP Patch](https://github.com/B2ORG/T6-B2OP-PATCH) on Plutonium, which does everything for you.
 
-The following things must be done:
+- ### Black Ops:
+    - ### Set the following in-game settings (`"SETTINGS" -> "GAME"`) to these values (one time thing, these save to your config):
 
-- Ensure `cg_flashScriptHashes 1` is set, this is a one time thing and will not change unless you lose your config.
-- Ensure `cg_drawIdentifier 1` is set, as this prevents splicing, this is a one time thing and will not change unless you lose your config.
-- Run the `flashScriptHashes 1` command at the end of your game if you do not game over, this is to prevent deeper modification of the game.
-- At the end of your game, show the scoreboard at least once. If your game ends to a game over, then let the final scoreboard show up.
+    ![image](/pages/bo1-options.png)
+    
+    - ### At the end of your game, for instance right before you're gonna reset:
+        - ### Click the `FLASH SCRIPT HASHES NOW` button. This is to prevent deeper modification of the game.
+        - ### Show the scoreboard or pause at least once. If your game ends to a game over, then let the final scoreboard show up.
+    - ### Most things above are automatically done with the [Competitive-T5](https://gitlab.com/EvelynYuki/Competitive-T5) plugin.
 
-If the top right displays `Mod loaded` text with a `*` symbol at the end, that game is not legit because that symbol is the "cheat state" which catches a lot more than just splicing and patching, quite literally hundreds of commands.
-
-</details>
+    - ### If the top right identifier starts with a `*` symbol, that game is not legit because that symbol is the "cheat state" which catches a lot more than just splicing and patching, quite literally hundreds of commands.
 
 ## Black Ops III
-
-<details>
-  <summary>Click to view.</summary>
-
-- Use [BOIII Community](https://gitlab.com/BOIII-Community/BOIII-Community) c1.1.5+, it prevents splicing and unwanted patching via the top left text.
-- Do not cover the top left of the game at any point, the entire game id must be visible at all times.
-
-</details>
+- ### Use the latest version of [BOIII Community](https://gitlab.com/BOIII-Community/BOIII-Community) (1.1.5+), it prevents splicing and unwanted patching via the top left text.
+- ### Do not cover the top left of the game at any point, the entire identifier must be visible at all times.
