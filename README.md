@@ -1,7 +1,7 @@
 # Cheating-PSA
 Important information about cheating in various Call of Duty Zombies titles regarding world record runs.
 
-Last Updated: 5/24/2026
+Last Updated: 6/17/2026
 
 Published: 2/16/2025
 

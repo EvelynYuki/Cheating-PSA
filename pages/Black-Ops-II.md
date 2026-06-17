@@ -13,6 +13,7 @@ The following commands/Dvars can be modified or used to cheat:
 | `zombie_taunt_freq`             |                          How often the zombies will taunt at the window after ripping a part off.                           |
 | `con_gameMsgWindow0MsgTime`     |                        The amount of time that god mode and other printed messages will appear for.                         |
 | `player_reviveTriggerRadius`    |                                    The radius of which you can revive another player at.                                    |
+| `revive_trigger_radius`         |                                    The radius of which you can revive another player at.                                    |
 | `g_speed`                       |                                        The speed of how quickly you can move around.                                        |
 | `timescale`                     |                                   Speeds up both the server and client side of the game.                                    |
 | `ai_corpseCount`                | Controls the amount of corpses that can be on the map at one time. This can be as low as `3` with the "Corpse Size" option. |

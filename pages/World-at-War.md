@@ -63,6 +63,7 @@ The following commands/Dvars can be modified or used to cheat:
 | `zombie_taunt_freq`             |                           How often the zombies will taunt at the window after ripping a part off.                           |
 | `cg_hudDamageIconTime`          |                                     How long the damage indicator is on the screen for.                                      |
 | `player_reviveTriggerRadius`    |                                    The radius of which you can revive another player at.                                     |
+| `revive_trigger_radius`         |                                    The radius of which you can revive another player at.                                    |
 | `g_speed`                       |                                        The speed of how quickly you can move around.                                         |
 | `sv_fps`                        |                       The rate that the internal server updates at, the client does not get affected.                        |
 | `timescale`                     |                                    Speeds up both the server and client side of the game.                                    |
