@@ -13,12 +13,11 @@ Requiring Plutonium is the only way to verify these games, because proper anti-c
 
     ![image](/pages/bo1-options.png)
     
-    - ### At the end of your game, for instance right before you're gonna reset:
-        - ### Click the `FLASH SCRIPT HASHES NOW` button. This is to prevent deeper modification of the game.
-        - ### Show the scoreboard or pause at least once. If your game ends to a game over, then let the final scoreboard show up.
-    - ### Most things above are automatically done with the [Competitive-T5](https://gitlab.com/EvelynYuki/Competitive-T5) plugin.
+    - ### At the end of your game, for instance right before you're gonna reset, click the `FLASH SCRIPT HASHES NOW` button. This is to prevent deeper modification of the game.
 
     - ### If the top right identifier starts with a `*` symbol, that game is not legit because that symbol is the "cheat state" which catches a lot more than just splicing and patching, quite literally hundreds of commands.
+
+    - ### All of this is automatically done in the [Competitive-T5](https://gitlab.com/EvelynYuki/Competitive-T5) plugin.
 
 ## Black Ops III
 - ### Use the latest version of [BOIII Community](https://gitlab.com/BOIII-Community/BOIII-Community) (1.1.5+), it prevents splicing and unwanted patching via the top left text.

@@ -1,9 +1,13 @@
 # Cheating-PSA
 Important information about cheating in various Call of Duty Zombies titles regarding world record runs.
 
-Last Updated: 6/17/2026
+Last updated: 6/17/2026
 
 Published: 2/16/2025
+
+Archived: 9/6/2026, due to the community not wanting to take everything laid out in this page seriously, I have decided to archive it and no longer maintain this. Despite many things in here being used throughout WR games over the years without being detected (except to a few after we started to crack down on cheating), some using the excuse "this is a copout for not watching the full gameplay" meanwhile a lot of things listed here would not be detected even while watching the entire thing on 0.25% speed, or "you'll always find a way around it" so no protection at all is better than some protection? What a joke, any normal community would be proactive about these issues instead of making excuses.
+
+The solutions to every game is still very much the only way to get everything under control, due to the nature of how Plutonium operates and protects itself, and I do not see this changing because there is not a single person left in the competitive scene who is able to do it properly without fucking up the game. Everything this page has been patched in Plutonium as they are found, some months even before they are made publicly available.
 
 > [!CAUTION]
 > This page may not always be up to date as many cheating methods are often discovered in private. If a game is missing, then it is likely that game has not been looked into thoroughly.
