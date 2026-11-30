@@ -2,9 +2,6 @@
 
 ## Obvious Cheating
 
-<details>
-    <summary>Click to view.</summary>
-
 ### God Mode
 This makes you invincible and unable to take any form of damage. Damage indicators will also not appear.
 
@@ -17,12 +14,7 @@ oJumpy has implemented a sort of indicator for GSC script injection within his m
 > [!WARNING]
 > In an unmodified state, the game is protected against injection on one front, however there are many more that are not covered.
 
-</details>
-
 ## Stealth Cheating
-
-<details>
-    <summary>Click to view.</summary>
 
 ### Dvars/Commands
 Since there are so many for this game, [I have put together an individual list of them here](/pages/Black-Ops-III-Dvars-And-Commands.md).
@@ -85,7 +77,5 @@ Console (PS4/Xbox) can have stealth patches via GSC mods to have something that 
 
 > [!CAUTION]
 > This is impossible to detect, as console can not have reliable anti-cheating measures.
-
-</details>
 
 ## [Next Page: Important Notes](/pages/Important-Notes.md)

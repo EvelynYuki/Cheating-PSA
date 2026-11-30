@@ -1,8 +1,6 @@
 # World at War
 
 ## Obvious Cheating
-<details>
-    <summary>Click to view.</summary>
 
 ### God Mode
 This makes you invincible and unable to take any form of damage. Damage indicators will also not appear.
@@ -43,11 +41,7 @@ The ingame mod system transfers certain aspects of custom maps to normal zombies
 > [!WARNING]
 > While obvious on some stuff, this can easily be abused as a form of stealth cheating.
 
-</details>
-
 ## Stealth Cheating
-<details>
-    <summary>Click to view.</summary>
 
 ### Dvars/Commands
 The following commands/Dvars can be modified or used to cheat:
@@ -165,6 +159,4 @@ Special rounds can also be changed with Cheat Engine, like the drop and box cycl
 > [!TIP]
 > This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
-</details>
-
-# [Next Page: Black Ops](/pages/Black-Ops.md)
+## [Next Page: Black Ops](/pages/Black-Ops.md)

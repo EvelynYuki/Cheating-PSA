@@ -118,4 +118,4 @@ Special rounds can also be changed with Cheat Engine, like the drop and box cycl
 > [!TIP]
 > This is only detectable via [Plutonium](/pages/Definitions.md#plutonium).
 
-# [Next Page: Black Ops III](/pages/Black-Ops-III.md)
+## [Next Page: Black Ops III](/pages/Black-Ops-III.md)

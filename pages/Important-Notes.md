@@ -23,4 +23,4 @@ You are able to inflate/deflate file sizes to make a file appear as if they were
 
 Combined with the previous note, this makes showing any type of file to prove integrity irrelevant.
 
-# [Next Page: The Solutions to Cheating in Zombies](/pages/Solutions-to-Cheating.md)
+## [Next Page: The Solutions to Cheating in Zombies](/pages/Solutions-to-Cheating.md)

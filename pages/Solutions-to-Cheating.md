@@ -4,7 +4,7 @@ With all of this information taken into account, there is a proper solution for 
 ## World at War - Black Ops - Black Ops II
 Requiring Plutonium is the only way to verify these games, because proper anti-cheating measures are only on that client.
 
-- ### World at War: It is a rule that you must play with the [Community Patch](https://gitlab.com/EvelynYuki/WAW-Community-Patch) on Plutonium, which does everything for you.
+- ### World at War: It is a rule that you must play with the [Community Patch](https://github.com/EvelynYuki/T4-Community-Patch) on Plutonium, which does everything for you.
 
 - ### Black Ops II: It is a rule that you must play with the [B2OP Patch](https://github.com/B2ORG/T6-B2OP-PATCH) on Plutonium, which does everything for you.
 
@@ -17,7 +17,7 @@ Requiring Plutonium is the only way to verify these games, because proper anti-c
 
     - ### If the top right identifier starts with a `*` symbol, that game is not legit because that symbol is the "cheat state" which catches a lot more than just splicing and patching, quite literally hundreds of commands.
 
-    - ### All of this is automatically done in the [Competitive-T5](https://gitlab.com/EvelynYuki/Competitive-T5) plugin.
+    - ### All of this is automatically done in the [Competitive-T5](https://github.com/EvelynYuki/Competitive-T5) plugin.
 
 ## Black Ops III
 - ### Use the latest version of [BOIII Community](https://gitlab.com/BOIII-Community/BOIII-Community) (1.1.5+), it prevents splicing and unwanted patching via the top left text.

@@ -2,9 +2,6 @@
 Below are pages that explain what certain things are that are mentioned throughout the entire PSA, it is recommended to read them so that you fully understand what certain terms used mean.
 
 ## Dvars/Commands
-<details>
-    <summary>Click to view.</summary>
-
 A Dvar is a variable that has a value attached to it, but can be edited by a player at any time via the in-game console or a GSC script.
 
 Some ways a player may edit a Dvar:
@@ -14,12 +11,7 @@ Some ways a player may edit a Dvar:
 
 - Using an external tool to write to the game's memory. This is impossible to know if used and does not have any indicator. These tools are publicly available for multiple games.
 
-</details>
-
 ## Fastfiles
-<details>
-    <summary>Click to view.</summary>
-
 Fastfiles are a specially compressed file that most older Call of Duty titles use to contain some of the following (not everything is mentioned due to irrelevance):
 
 - Models - Determines weapon shapes, map objects, etc.
@@ -32,12 +24,7 @@ There are many tools that exist for decompressing and recompressing these files,
 
 Some tools do not have that problem at all, such as [OpenAssetTools](https://openassettools.dev), which allows you to create new fastfiles based on any original game file, avoiding broken assets.
 
-</details>
-
 ## Plutonium
-<details>
-    <summary>Click to view.</summary>
-
 Plutonium is a client that improves the security of the game and adds quality of life features, but also adds specific anti-cheating measures for world records in zombies.
 
 On the latest version of Plutonium, the following features exist:
@@ -87,6 +74,4 @@ None of these hashes should change mid-game at any point, if it does then someth
 
 ## All of these anti-cheating measures are the best way to verify that world record games are legitimately achieved.
 
-</details>
-
-# [Next Page: World at War](/pages/World-at-War.md)
+## [Next Page: World at War](/pages/World-at-War.md)

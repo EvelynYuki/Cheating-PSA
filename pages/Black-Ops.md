@@ -1,9 +1,6 @@
 # Black Ops
 
 ## Obvious Cheating
-<details>
-    <summary>Click to view.</summary>
-
 ### God Mode
 This makes you invincible and unable to take any form of damage. Damage indicators will also not appear.
 
@@ -88,11 +85,7 @@ Missing hostname text on the scoreboard (typically `BlackOpsZombie` or `BGamerZo
 > [!WARNING]
 > There are commands to bring this text back.
 
-</details>
-
 ## Stealth Cheating
-<details>
-    <summary>Click to view.</summary>
 
 ### Dvars/Commands
 The following commands/Dvars can be modified or used to cheat:
@@ -312,7 +305,5 @@ Players have created programs to place both modified and vanilla fastfiles in th
 
 ### Health Bar
 Players have created health bar programs that tell you the exact amount of health you have, along with a bar to visualize the amount. This exists in older versions of TIM.
-
-</details>
 
 ## [Next Page: Black Ops II](/pages/Black-Ops-II.md)
